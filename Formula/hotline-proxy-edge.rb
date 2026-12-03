@@ -3,8 +3,8 @@ class HotlineProxyEdge < Formula
   desc "Hotline proxy, newest build of main (signed and notarized, Apple silicon)"
   homepage "https://github.com/hotlinehq/hotline"
   url "https://github.com/hotlinehq/hotline/releases/download/edge/hotline-proxy_edge_darwin_arm64.tar.gz"
-  version "edge-20261117210217-ed2e13192d4d"
-  sha256 "3a23d87cd5385460b42f56186ffbe57672c93708550ea057864eea257fb50bc8"
+  version "edge-20261203205443-c16ecffa17c8"
+  sha256 "c8bcb57c6dfc24b16f41bc726a003b484d364ea92121fc224af439afffdbad46"
   license "Apache-2.0"
 
   depends_on arch: :arm64
